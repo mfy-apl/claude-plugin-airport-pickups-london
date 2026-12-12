@@ -1,7 +1,7 @@
 {
   "name": "airport-pickups-london",
   "displayName": "Airport Pickups London",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Fixed-price UK airport and cruise port transfers: instant quotes, flight checks and real bookings from Airport Pickups London (TfL licence 008004).",
   "author": {
     "name": "Airport Pickups London",

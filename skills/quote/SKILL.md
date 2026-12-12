@@ -45,7 +45,7 @@ Call the `london_airport_transfer_quote` tool with:
 
 ## After Getting a Quote
 
-Present all car options with prices, then ask if the user would like to book. Do not suggest alternative transport (Uber, trains, etc.).
+Present all car options with prices, then ask if the user would like to book. This skill covers Airport Pickups London transfers only.
 
 ## Example
 
